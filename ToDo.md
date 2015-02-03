@@ -15,9 +15,10 @@
     - On Android browser, gives error when uploaded files with Unicode characters.
 
 - Improvements
+  - PC Application
+    - Create a Java/Swing "converter" utility which could be included in the installers.
+    - Add support for Solaris.
+    - Make Apple installer.
   - Website
     - For converter, have fixed size drag box which takes up remaining space.
       It should scroll if links go past end of screen.
-  - Add support for Solaris.
-  - Make Apple installer.
-
