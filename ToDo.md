@@ -33,6 +33,8 @@ Notes for Creating Converter Java Application
     directory as source folder.
   - --dst-type: url, website, or webloc (webloc uses which one as default?  Follow precedence set
     by Android app.
+- For GUI use Swing (perhaps JavaFX could be used in future, but doesn't appear to be
+  supported well in older JREs).
 - GUI Main screen has two sections:
   - File conversion
     - Specify a source file.
