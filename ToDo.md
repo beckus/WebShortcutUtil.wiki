@@ -22,6 +22,9 @@
   - Website
     - For converter, have fixed size drag box which takes up remaining space.
       It should scroll if links go past end of screen.
+    - Make the table in the converter fixed-width.  While I like that it resizes itself
+      to fit the data, this causes it to jump around too much as shortcuts are added
+      and removed.
     - Improve browser support.
 
 Notes for Creating Converter Java Application
